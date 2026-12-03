@@ -1,0 +1,4 @@
+9780131103627|The C Programming Language|Brian Kernighan|Programming|1
+9780262033848|Introduction to Algorithms|Thomas Cormen|Computer Science|1
+9780132350884|Clean Code|Robert Martin|Programming|0
+9780743273565|The Great Gatsby|F Scott Fitzgerald|Fiction|1
